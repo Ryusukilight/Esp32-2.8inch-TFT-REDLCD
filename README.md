@@ -13,7 +13,7 @@ Dual-mode (**Wi-Fi WebSocket + Bluetooth HID**) karaoke remote firmware for **So
 4. **Android Flashing:** Open an Android ESP32 Flasher app (such as a USB-OTG ESP32 flasher app), load the `.bin`, set the offset to **`0x0`** (or **`0x10000`** for app-only), and flash.
 
 ## 📄 Song List Converter & TSV Upload (`songs.tsv`)
-1. **Convert XLS/XLSX to `songs.tsv`:** Open the converter page https://ryusukilight.github.io/esp-buttons-firmware-LCD-Red/XLS_to_TSV_for_touch_Type.html, load your Excel file (`songhub_prebuilt_songlist.xls` / `.xlsx` with `NUMBER`, `TITLE`, and `ARTIST` columns), and download the sorted **`songs.tsv`**.
+1. **Convert XLS/XLSX to `songs.tsv`:** Open the converter page https://ryusukilight.github.io/SonghubRemote-DualBoot-C3-WROVER-4x5buttons/XLS_to_TSV_for_button_type.html, load your Excel file (`songhub_prebuilt_songlist.xls` / `.xlsx` with `NUMBER`, `TITLE`, and `ARTIST` columns), and download the sorted **`songs.tsv`**.
 2. **Connect to the Remote AP:** Power on the board, connect your phone/PC to **`EBJRemote`** (`EBJ12345`), and open **`http://192.168.4.1`**.
 3. **Upload via Web UI:** Under **Song List OTA Update**, select your `songs.tsv` file and click **Upload Song List**.
 4. **Index Build:** The firmware writes `/songs.tsv` to LittleFS and automatically builds `/songs.idx` (sparse RAM anchor step `32`). You can also monitor upload/index status via Serial at `115200` baud.
