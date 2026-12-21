@@ -3,14 +3,13 @@
 Dual-mode (**Wi-Fi WebSocket + Bluetooth HID**) karaoke remote firmware for **SongHub**, featuring a **240×320 TFT Touchscreen UI (`TFT_eSPI` + `XPT2046_Touchscreen`)**, built-in AP/STA web portal (`EBJRemote`), Ed25519 device activation, and LittleFS-backed song-list lookup with binary index generation.
 
 ## 📦 Firmware Files
-- `ESP32-C3-Songhub-RedLCD.bin` — ESP32-C3 build
 - `ESP32-Wrover-Songhub-RedLCD.bin` — ESP32 WROVER / classic ESP32 build
 
 ## ⚡ Flashing (Download BIN + ESP32 Flasher — PC & Android)
-1. Download the `.bin` for your board from this repository (`ESP32-C3-Songhub-RedLCD.bin` or `ESP32-Wrover-Songhub-RedLCD.bin`).
+1. Download `ESP32-Wrover-Songhub-RedLCD.bin` from this repository.
 2. Connect your board via USB (on Android, use a data-capable OTG cable/adapter; on PC, install the USB-UART/CDC driver if needed).
-3. **PC Flashing:** Open an ESP32 Flasher tool (such as ESP Flash Download Tool or `esptool`), select the downloaded `.bin`, set the offset to **`0x0`** (or **`0x10000`** if flashing app-only over an existing bootloader/partition table), and flash.
-4. **Android Flashing:** Open an Android ESP32 Flasher app (such as a USB-OTG ESP32 flasher app), load the `.bin`, set the offset to **`0x0`** (or **`0x10000`** for app-only), and flash.
+3. **PC Flashing:** Open an ESP32 Flasher tool (such as ESP Flash Download Tool or `esptool`), select `ESP32-Wrover-Songhub-RedLCD.bin`, set the offset to **`0x0`** (or **`0x10000`** if flashing app-only over an existing bootloader/partition table), and flash.
+4. **Android Flashing:** Open an Android ESP32 Flasher app (such as a USB-OTG ESP32 flasher app), load `ESP32-Wrover-Songhub-RedLCD.bin`, set the offset to **`0x0`** (or **`0x10000`** for app-only), and flash.
 
 ## 📄 Song List Converter & TSV Upload (`songs.tsv`)
 1. **Convert XLS/XLSX to `songs.tsv`:** Open the converter page https://ryusukilight.github.io/SonghubRemote-DualBoot-C3-WROVER-4x5buttons/XLS_to_TSV_for_button_type.html, load your Excel file (`songhub_prebuilt_songlist.xls` / `.xlsx` with `NUMBER`, `TITLE`, and `ARTIST` columns), and download the sorted **`songs.tsv`**.
@@ -45,4 +44,3 @@ Dual-mode (**Wi-Fi WebSocket + Bluetooth HID**) karaoke remote firmware for **So
 
 ## 👨‍💻 Developer
 **Electronicsbuilds by ArnelJr** — [Facebook Page](https://www.facebook.com/Arneljreasybuild) · [Support](https://www.facebook.com/ryusukilight) · [GitHub](https://github.com/Ryusukilight)
-```[cite: 11, 12, 13]
